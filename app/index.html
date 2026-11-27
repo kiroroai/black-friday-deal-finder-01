@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Scout — Black Friday 2026 deals, checked</title>
+<meta name="description" content="32 real Black Friday and Cyber Monday deals, each price-checked on 27 Nov 2026 at its store, with an honest verdict on whether the cut is real.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">Black Friday · Cyber Monday · <span id="sale-window"></span></p>
+    <h1>Deal Scout</h1>
+    <p class="tagline">Real prices, checked deal by deal. No fake discounts, no inflated “was” prices — every cut below was read at its store on <strong id="checked-date"></strong>.</p>
+    <dl class="stats">
+      <div><dt>Deals checked</dt><dd id="stat-deals">–</dd></div>
+      <div><dt>Average discount</dt><dd id="stat-avg">–</dd></div>
+      <div><dt>Total you could save</dt><dd id="stat-save">–</dd></div>
+      <div><dt>Best deal</dt><dd id="stat-best">–</dd></div>
+    </dl>
+  </div>
+</header>
+
+<section class="controls wrap" id="controls" aria-label="Find a deal">
+  <div class="row">
+    <label class="search">Search
+      <input id="search" type="search" placeholder="Try “AirPods”, “OLED”, “vacuum”…">
+    </label>
+    <label>Store
+      <select id="store">
+        <option value="All">All stores</option>
+      </select>
+    </label>
+    <label>At least
+      <select id="min-off">
+        <option value="0">Any discount</option>
+        <option value="20">20% off</option>
+        <option value="40">40% off</option>
+        <option value="50">50% off</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="best">Best deal first</option>
+        <option value="pct">Biggest discount</option>
+        <option value="save">Most dollars saved</option>
+        <option value="price">Lowest price</option>
+      </select>
+    </label>
+  </div>
+  <div class="row chips-row">
+    <div class="chips" id="cat-chips" aria-label="Category"></div>
+  </div>
+  <div class="row chips-row">
+    <div class="chips" id="verdict-chips" aria-label="Verdict"></div>
+  </div>
+</section>
+
+<main id="view" class="wrap" aria-live="polite"></main>
+
+<section class="method wrap" aria-label="How we check deals">
+  <h2>How we check a deal</h2>
+  <ol>
+    <li><strong>Read the price at the store</strong> (or in a deals roundup that names the store) on the day — never from memory, never from last year’s sale.</li>
+    <li><strong>Compare it with the store’s own usual price</strong> and with what the product has sold for before. A “70% off” label means nothing if the price was raised first.</li>
+    <li><strong>Give it an honest verdict.</strong> TRUE LOW means the lowest price we have seen for it. STRONG means a deep, rare cut. GOOD means a solid saving. MODEST means the cut is real but small — we say so instead of hyping it.</li>
+    <li><strong>Drop what we cannot verify.</strong> If the price or the link does not check out, the deal does not make the list.</li>
+  </ol>
+  <p>Prices move fast in Black Friday week and stock runs out. Always confirm the live price at the store before you buy — the link on each card takes you straight to that store’s search for the exact product.</p>
+</section>
+
+<footer class="wrap">
+  <p>Deal Scout is an independent deal finder built for Black Friday 2026. Prices were checked on 27 Nov 2026 at the stores and sources named on each deal. Store names and product names belong to their owners; links go to the stores themselves. No prices are invented and no deal is listed without a source.</p>
+</footer>
+
+<script type="module" src="/main.js"></script>
+</body>
+</html>
